@@ -1,5 +1,5 @@
 usethis::use_git_config(
-  user.name = "ccbcanpstudent",
+  user.name = "maptv",
   user.email = "ccbcanpstudent@gmail.com",
 )
 
